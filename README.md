@@ -2,27 +2,7 @@
 
 **Yargıtay içtihat ve emsal karar araştırması için yapay zekâ destekli masaüstü uygulaması.**
 
-Legal Kitty, Türk hukuk içtihatları (Yargıtay kararları) arasında semantik (anlamsal) ve anahtar kelime bazlı derinlemesine arama yapmanızı sağlayan hızlı ve modern bir masaüstü istemcisidir.
-
----
-
-## Öne Çıkan Özellikler
-
-- 🔍 **4 Farklı Arama Derinliği**:
-  - **Hızlı**: Sorgunuzu doğrudan hibrit aramayla tarar (~5–15 sn).
-  - **İsabetli**: Bulunan kararları ikinci bir yeniden sıralama (reranking) filtresinden geçirir (~15–40 sn).
-  - **Kapsamlı**: Sorgunuzu yapay zekâ ile farklı hukuki açılardan genişleterek arar (~15–40 sn).
-  - **Derin (Önerilen)**: Genişletme ve yeniden sıralamayı birleştirerek en yüksek kaliteli sonuçları listeler (~30–90 sn).
-- 📑 **Hızlı Karar Okuyucu**: Arama sayfasından ayrılmadan kararları açıp okuyabilir, `J` / `K` kısayollarıyla kararlar arasında hızla gezinebilirsiniz.
-- 🎯 **Akıllı Terim Vurgulama**: Arama yapılan kavram ve anahtar kelimeleri karar metni içinde otomatik olarak vurgular.
-- 📋 **Atıf ve Alıntı Kopyalama**:
-  - Karar başlığından tek tıkla standart Yargıtay atıf formatını (`Yargıtay X. HD, E. ..., K. ...`) kopyalama.
-  - Karar metninden bir bölüm seçildiğinde metinle birlikte atfı otomatik birleştiren alıntı menüsü.
-- 🤖 **AI Ajan (MCP) Entegrasyonu**:
-  - **Claude Desktop** ve **Google Antigravity** ile tek tıkla yerel köprü (bridge) bağlantısı.
-  - Yapay zekâ asistanlarınızın Legal Kitty oturumunuzu kullanarak doğrudan karar araması yapabilmesini sağlar.
-- 🎨 **Kişiselleştirilebilir Arayüz**: Koyu / Açık tema desteği ve ayarlanabilir yazı boyutu.
-- 🔔 **Güncelleme Bildirimi**: Yeni bir sürüm yayınlandığında uygulama içinden haber verir ve indirme sayfasına yönlendirir.
+Legal Kitty, Türk hukuk içtihatları (Yargıtay kararları) arasında semantik (anlamsal) ve anahtar kelime bazlı derinlemesine arama yapmanızı sağlayan hızlı ve modern bir masaüstü uygulamadır.
 
 ---
 
@@ -37,8 +17,12 @@ En son sürümü [**Releases**](https://github.com/fisaogullari/legal-kitty-rele
 
 > [!TIP]
 > **İlk Açılış Uyarısı ("Geliştirici doğrulanamadı" / "Uygulama açılamıyor")**:
-> Uygulama bağımsız geliştirildiği için macOS Gatekeeper ilk açılışta güvenlik uyarısı verebilir. Uygulamayı ilk kez açmak için:
-> - `Applications` klasöründeki **Legal Kitty** ikonuna **Sağ Tıklayın (veya Control tuşuyla tıklayın)** → **Aç**'ı seçin ve gelen uyarıda **Aç** butonuna basın.
+> Uygulama bağımsız geliştirildiği için macOS Gatekeeper ilk açılışta güvenlik uyarısı verebilir.
+> Uygulamayı ilk kez açmak için:
+> - Ugulamayı normal bir şekilde açmayı deneyin. Muhtemelen şu tarzda bir uyarı verecek.
+> Tamam diyip pencereyi kapatın. Sonra `Ayarlar`a girip `Gizlilik & Güvenlik` sekmesine tıklayın.
+> Aşağıya doğru kaydırdığınızda `Güvenlik` başlığı altında `yine de aç` butonu olduğunu göreceksiniz.
+> Bu butona tıklayıp açılan pencerede gerekli adımları onaylayın
 > - Ya da Terminal'de şu komutu bir kez çalıştırabilirsiniz:
 >   ```bash
 >   xattr -dr com.apple.quarantine /Applications/Legal\ Kitty.app
