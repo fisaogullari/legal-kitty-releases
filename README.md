@@ -22,7 +22,7 @@ En son sürümü [**Releases**](https://github.com/fisaogullari/legal-kitty-rele
 > - Ugulamayı normal bir şekilde açmayı deneyin. Muhtemelen şu tarzda bir uyarı verecek.
 > Tamam diyip pencereyi kapatın. Sonra `Ayarlar`a girip `Gizlilik & Güvenlik` sekmesine tıklayın.
 > Aşağıya doğru kaydırdığınızda `Güvenlik` başlığı altında `yine de aç` butonu olduğunu göreceksiniz.
-> Bu butona tıklayıp açılan pencerede gerekli adımları onaylayın
+> Bu butona tıklayıp açılan pencerede gerekli adımları onaylayın.
 > - Ya da Terminal'de şu komutu bir kez çalıştırabilirsiniz:
 >   ```bash
 >   xattr -dr com.apple.quarantine /Applications/Legal\ Kitty.app
