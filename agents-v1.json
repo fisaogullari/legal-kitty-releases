@@ -1,0 +1,108 @@
+{
+  "updated": "2026-12-26T14:53:28.757Z",
+  "components": {
+    "claude": {
+      "version": "0.120.1",
+      "platforms": {
+        "macos-aarch64": {
+          "url": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.120.1/claude-agent-acp-darwin-arm64.zip",
+          "hash": "sha256:5321eed994dba4b8cdf382fd7f81440de799751b8db9a5229a03e4850a299aa8",
+          "bytes": 226018613,
+          "entry": "claude-agent-acp"
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.120.1/claude-agent-acp-darwin-x64.zip",
+          "hash": "sha256:f800e0484c9b55f1acd3dc3e1008c88289aca5eb11fe1e0bace77c0757edaebd",
+          "bytes": 230907040,
+          "entry": "claude-agent-acp"
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.120.1/claude-agent-acp-windows-x64.zip",
+          "hash": "sha256:feb1396b8a1d9db2b535350752d8f5529fd6f2da94f3d5b719b9f4b9e2522f6f",
+          "bytes": 253990082,
+          "entry": "claude-agent-acp.exe"
+        }
+      }
+    },
+    "codex-acp": {
+      "version": "2.18.0",
+      "platforms": {
+        "any": {
+          "url": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.18.0.tgz",
+          "hash": "sha512:3977b277b986f19388186896f99c285ba1ba1319b5542ffe507f6054629afcfc07e747d8e1edf34c271c3e0a45858543b3509b7c2edc248413744f8cd05c8f36",
+          "bytes": 483396,
+          "entry": "package/dist/index.js"
+        }
+      }
+    },
+    "codex": {
+      "version": "0.180.0",
+      "platforms": {
+        "macos-aarch64": {
+          "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.180.0-darwin-arm64.tgz",
+          "hash": "sha512:d7d206f1f3469b034fa9d90ff44bac7c324a08fd627b1afe5aaa6050c4810f97d2b2d2b6e69e06fa0e30e371b5325bb6f3a3c8fa71440d6c80d5b8d5493c4024",
+          "bytes": 147801584,
+          "entry": "package/vendor/aarch64-apple-darwin/bin/codex"
+        },
+        "macos-x86_64": {
+          "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.180.0-darwin-x64.tgz",
+          "hash": "sha512:01cb5ac96899d6c395402664644305cd1079784622f016a27ac6aff902d94a4c231fc6533cc45554cffd991907457bf42d876c8d8ac4afca242923cd8aa98708",
+          "bytes": 159255419,
+          "entry": "package/vendor/x86_64-apple-darwin/bin/codex"
+        },
+        "windows-x86_64": {
+          "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.180.0-win32-x64.tgz",
+          "hash": "sha512:77696f2fcf4f1b622a50ea05eba11e18e50ff6cc215dc5c3ae370452a7f4a04c1aea35166c61a98baa67656ba0af852caac1cd70f80c940e499c720d447ea0d1",
+          "bytes": 173135347,
+          "entry": "package/vendor/x86_64-pc-windows-msvc/bin/codex.exe"
+        }
+      }
+    },
+    "bun": {
+      "version": "1.5.0",
+      "platforms": {
+        "macos-aarch64": {
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-aarch64.zip",
+          "hash": "sha256:f194c2c97c18cf3b1e55b5be86bcc6f31d8fb614e196da266986df44027e6e67",
+          "bytes": 67869248,
+          "entry": "bun-darwin-aarch64/bun"
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-x64-baseline.zip",
+          "hash": "sha256:4a680c67c2534ead464546ef32f541a74de6559790ff9876e029e937d0dfc4ec",
+          "bytes": 72715989,
+          "entry": "bun-darwin-x64-baseline/bun"
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-baseline.zip",
+          "hash": "sha256:b6f2774ac46a886adfc51882b1246fb2bc7ea54eda23de045877c09c65990238",
+          "bytes": 81664491,
+          "entry": "bun-windows-x64-baseline/bun.exe"
+        }
+      }
+    },
+    "agy": {
+      "version": "1.6.2",
+      "platforms": {
+        "macos-aarch64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.2-5702762789470208/darwin-arm/cli_mac_arm64.tar.gz",
+          "hash": "sha256:4efcdc73c64d8b4021f0eab2b448da902fad8d7398c632fc32de66964e82e59a",
+          "bytes": 112908520,
+          "entry": "antigravity"
+        },
+        "macos-x86_64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.2-5702762789470208/darwin-x64/cli_mac_x64.tar.gz",
+          "hash": "sha256:a721cb3281d1e503a5e176f2ad6747f163e4a9c89b2293fcc5b2105f1967c2e3",
+          "bytes": 121280334,
+          "entry": "antigravity"
+        },
+        "windows-x86_64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.2-5702762789470208/windows-x64/cli_windows_x64.exe",
+          "hash": "sha256:3f01a04dff7563f0d88090016de55a3efcbc30fce91b129b0e74565474eb1054",
+          "bytes": 332987400,
+          "entry": "cli_windows_x64.exe"
+        }
+      }
+    }
+  }
+}
